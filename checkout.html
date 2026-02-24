@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | The In-between</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">The In-between</a>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="checkout.html" aria-current="page">Checkout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container checkout-layout">
+        <section>
+          <h1>Checkout</h1>
+          <div id="cart-items" class="stack"></div>
+          <p class="total">Total: <strong id="cart-total">$0.00</strong></p>
+        </section>
+
+        <aside class="card">
+          <h2>Pickup Details</h2>
+          <form id="checkout-form" class="stack">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Pickup Time
+              <input type="time" name="pickupTime" required />
+            </label>
+            <label>
+              Notes
+              <textarea name="notes" rows="3" placeholder="Milk preference, no sugar, etc."></textarea>
+            </label>
+            <button class="button" type="submit">Place Order</button>
+          </form>
+          <p id="order-message" class="success" aria-live="polite"></p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> The In-between</p>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/checkout.js"></script>
+  </body>
+</html>
